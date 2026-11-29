@@ -29,7 +29,7 @@ What's really interesting is [Episode 2 of Data with Duke](https://youtu.be/U4-n
 
 So when I add ads onto the site, every visitor will likely get a unique experience. Because like Social Media feeds, Spotify playlists and your Loyalty Card vouchers, the ads you receive on websites will often be tailored to your own unique browsing experience.
 
-Of course it's a lot more complex than that (so don't worry.. **THOSE** ads would probably show up even if you *didn't* clean up your browser history), but it would be curious to know what ads you're seeong on my site. Let me know in the comments or [drop me a message](/contact)
+Of course it's a lot more complex than that (so don't worry.. **THOSE** ads would probably show up even if you *didn't* clean up your browser history), but it would be curious to know what ads you're seeing on my site. Let me know in the comments or [drop me a message](/contact)
 
 Oh! And don't forget to check out my Facebook and Instagram pages - more coming in the next few weeks but I'll be using that platform to teach some quick wins when analysing Spreadsheet data.
 

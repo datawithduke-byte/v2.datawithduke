@@ -57,7 +57,7 @@ But no, wait a minute, I want a phone number. So if I proceed it with a zero, ty
 
 ### Check out my other pages
 
- Anyway, let's come back on to dates. Now, I am going to do a full video when it comes to date functions, because if you've been watching the short videos on Facebook and Instagram, but you'll see that we're actually using elements of dates in order to run some quite complex calculations. So go and check those out. If you haven't seen them, go and look me up, [https://facebook.com/datawithduke](Data with Duke on Facebook), [https://www.instagram.com/datawithduke/](Instagram). You'll also find me on [https://www.linkedin.com/groups/14943110/](LinkedIn) as well if that's your thing. And what I'm doing there is just a series of short videos where we're actually doing some very basic analytics. And as part of that, we've been looking at actually breaking down months into component parts.
+ Anyway, let's come back on to dates. Now, I am going to do a full video when it comes to date functions, because if you've been watching the short videos on Facebook and Instagram, but you'll see that we're actually using elements of dates in order to run some quite complex calculations. So go and check those out. If you haven't seen them, go and look me up, [Data with Duke on Facebook](https://facebook.com/datawithduke), [Instagram](https://www.instagram.com/datawithduke/). You'll also find me on [LinkedIn](https://www.linkedin.com/groups/14943110/) as well if that's your thing. And what I'm doing there is just a series of short videos where we're actually doing some very basic analytics. And as part of that, we've been looking at actually breaking down months into component parts.
  
  ### Playing with dates
 

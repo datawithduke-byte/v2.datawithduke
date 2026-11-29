@@ -12,7 +12,7 @@ tags: ["Artificial Intelligence", "Machine Learning", "AI Art", "Creativity", "C
 
 ---
 
-# Season 2 Episode 1 – Can AI understand Art?
+# Season 2 Episode 1 -  Can AI Understand Art? Data, Copyright and the Human Spark?
 
 ---
 
